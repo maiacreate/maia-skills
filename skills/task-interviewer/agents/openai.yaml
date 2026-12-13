@@ -1,0 +1,4 @@
+interface:
+  display_name: "Task interviewer"
+  short_description: "Asks the right questions first, writes a brief, then finishes the job"
+  default_prompt: "Interview me about this task before you start."
